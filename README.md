@@ -13,5 +13,8 @@ GitHub Actions 每 15 分钟检查一次上游，实际执行时间取决于 Git
 把自有 Kazumi JSON 放到 `custom/`，文件名须与规则 `name` 相同，避免与上游同名。修改规则时递增 `version`。推送到 `main` 后自动重建目录。`catalog/` 是生成产物。
 
 - `triomi-blender-open-movies` 检索 Blender 官方 PeerTube 开放电影频道，例如 *HERO*。频道也发布幕后内容，具体作品和署名信息见 [Blender Studio](https://studio.blender.org/films/) 与 [官方频道](https://video.blender.org/c/blender_open_movies/videos)。
+- `triomi-morevna-animation` 检索 Morevna Project 的开放动画频道。可用 `Pepper` 搜索《Pepper & Carrot》。[工作室](https://morevnaproject.org/) · [播放频道](https://peertube.touhoppai.moe/c/9e950da8-5f2f-481c-b81c-185734bf62eb/videos)
+
+上游现役表示规则仍在 KazumiRules 目录。实际搜索和播放取决于站点、地区和播放器支持。
 
 上游规则保留 [KazumiRules 的 MIT 许可和版权声明](LICENSE)。媒体由各来源提供，作品授权以权利方说明为准。

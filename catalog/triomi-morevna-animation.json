@@ -1,0 +1,28 @@
+{
+  "api": "9",
+  "type": "anime",
+  "name": "triomi-morevna-animation",
+  "version": "1.0",
+  "author": "Triomi",
+  "baseURL": "https://peertube.touhoppai.moe",
+  "useNativePlayer": true,
+  "useWebview": false,
+  "searchMode": "api",
+  "searchApiConfig": {
+    "request": {
+      "url": "https://peertube.touhoppai.moe/api/v1/video-channels/9e950da8-5f2f-481c-b81c-185734bf62eb/videos",
+      "query": { "search": "@keyword", "count": 25 }
+    },
+    "listPath": "$.data[*]",
+    "namePath": "$.name",
+    "sourcePath": "$.uuid"
+  },
+  "chapterMode": "api",
+  "chapterApiConfig": {
+    "request": { "url": "https://peertube.touhoppai.moe/api/v1/videos/@source" },
+    "roadsPath": "",
+    "episodesPath": "$.streamingPlaylists[0]",
+    "episodeNamePath": "$.name",
+    "episodeUrlPath": "$.playlistUrl"
+  }
+}
