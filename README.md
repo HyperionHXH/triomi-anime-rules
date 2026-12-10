@@ -14,7 +14,10 @@ GitHub Actions 每 15 分钟检查一次上游，实际执行时间取决于 Git
 
 - `triomi-blender-open-movies` 检索 Blender 官方 PeerTube 开放电影频道，例如 *HERO*。频道也发布幕后内容，具体作品和署名信息见 [Blender Studio](https://studio.blender.org/films/) 与 [官方频道](https://video.blender.org/c/blender_open_movies/videos)。
 - `triomi-morevna-animation` 检索 Morevna Project 的开放动画频道。可用 `Pepper` 搜索《Pepper & Carrot》。[工作室](https://morevnaproject.org/) · [播放频道](https://peertube.touhoppai.moe/c/9e950da8-5f2f-481c-b81c-185734bf62eb/videos)
+- `triomi-jibi` 检索 [叽哔动漫](https://www.jibi.cc/) 番剧目录。实测部分视频画面自带博彩广告，不是客户端弹幕。
+- `triomi-haixingdmx` 检索 [海星动漫](https://www.haixingdmx.com/) 番剧目录。实测「播放列表 6」能起播，个别分片曾请求失败。
 
 上游现役表示规则仍在 KazumiRules 目录。实际搜索和播放取决于站点、地区和播放器支持。
+规则更新不需要重新安装 Triomi。在应用内刷新仓库查看新增规则；已安装来源可在「番剧规则与来源」检查更新。
 
 上游规则保留 [KazumiRules 的 MIT 许可和版权声明](LICENSE)。媒体由各来源提供，作品授权以权利方说明为准。

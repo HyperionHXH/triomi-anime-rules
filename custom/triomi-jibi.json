@@ -1,0 +1,19 @@
+{
+  "api": "4",
+  "type": "anime",
+  "name": "triomi-jibi",
+  "version": "1.0",
+  "author": "Triomi",
+  "muliSources": true,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "useLegacyParser": true,
+  "usePost": false,
+  "baseURL": "https://www.jibi.cc/",
+  "searchURL": "https://www.jibi.cc/index.php/vod/search/wd/@keyword.html",
+  "searchList": "//div[@class='module-card-item module-item']",
+  "searchName": "//div[@class='module-card-item-title']/a",
+  "searchResult": "//div[@class='module-card-item-title']/a",
+  "chapterRoads": "//div[@class='module-play-list']",
+  "chapterResult": "//a[@class='module-play-list-link']"
+}

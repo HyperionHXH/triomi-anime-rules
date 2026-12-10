@@ -132,6 +132,24 @@
   {
     "author": "Triomi",
     "useNativePlayer": true,
+    "name": "triomi-haixingdmx",
+    "version": "1.0",
+    "api": 4,
+    "origin": "Triomi",
+    "website": "https://www.haixingdmx.com/"
+  },
+  {
+    "author": "Triomi",
+    "useNativePlayer": true,
+    "name": "triomi-jibi",
+    "version": "1.0",
+    "api": 4,
+    "origin": "Triomi",
+    "website": "https://www.jibi.cc/"
+  },
+  {
+    "author": "Triomi",
+    "useNativePlayer": true,
     "name": "triomi-morevna-animation",
     "version": "1.0",
     "api": 9,

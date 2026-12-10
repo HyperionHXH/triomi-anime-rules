@@ -1,0 +1,19 @@
+{
+  "api": "4",
+  "type": "anime",
+  "name": "triomi-haixingdmx",
+  "version": "1.0",
+  "author": "Triomi",
+  "muliSources": true,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "useLegacyParser": true,
+  "usePost": false,
+  "baseURL": "https://www.haixingdmx.com/",
+  "searchURL": "https://www.haixingdmx.com/s_all?ex=1&kw=@keyword",
+  "searchList": "//div[@class='lpic']/ul/li",
+  "searchName": "//h2/a",
+  "searchResult": "//h2/a",
+  "chapterRoads": "//div[@class='movurl']/ul",
+  "chapterResult": "//li/a"
+}
