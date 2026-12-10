@@ -1,0 +1,17 @@
+# Triomi 番剧规则
+
+Triomi 播放源目录。通过 Kazumi 兼容格式同步上游的现役规则和已归档规则，并发布单独维护的播放来源。
+
+- 仓库地址：`https://raw.githubusercontent.com/HyperionHXH/triomi-anime-rules/main/catalog/index.json`
+- [现役索引](catalog/index.json) · [归档索引](catalog/archive.json) · [上游提交](catalog/upstream.json)
+- 在 Triomi 打开「追番 → 设置 → 番剧规则与来源 → 添加插件来源」。归档规则须单独确认安装，默认停用。
+
+## 同步与自有来源
+
+GitHub Actions 每 15 分钟检查一次上游，实际执行时间取决于 GitHub 调度。可手动运行 **Sync KazumiRules**。生成器从同一上游提交读取索引和规则，保留文件原始内容以及 `deprecated` 状态。若校验失败，已发布目录保持可用。
+
+把自有 Kazumi JSON 放到 `custom/`，文件名须与规则 `name` 相同，避免与上游同名。修改规则时递增 `version`。推送到 `main` 后自动重建目录。`catalog/` 是生成产物。
+
+- `triomi-blender-open-movies` 检索 Blender 官方 PeerTube 开放电影频道，例如 *HERO*。频道也发布幕后内容，具体作品和署名信息见 [Blender Studio](https://studio.blender.org/films/) 与 [官方频道](https://video.blender.org/c/blender_open_movies/videos)。
+
+上游规则保留 [KazumiRules 的 MIT 许可和版权声明](LICENSE)。媒体由各来源提供，作品授权以权利方说明为准。

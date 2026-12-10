@@ -1,0 +1,28 @@
+{
+  "api": "9",
+  "type": "anime",
+  "name": "triomi-blender-open-movies",
+  "version": "1.0",
+  "author": "Triomi",
+  "baseURL": "https://video.blender.org",
+  "useNativePlayer": true,
+  "useWebview": false,
+  "searchMode": "api",
+  "searchApiConfig": {
+    "request": {
+      "url": "https://video.blender.org/api/v1/video-channels/blender_open_movies/videos",
+      "query": { "search": "@keyword", "count": 25 }
+    },
+    "listPath": "$.data[*]",
+    "namePath": "$.name",
+    "sourcePath": "$.uuid"
+  },
+  "chapterMode": "api",
+  "chapterApiConfig": {
+    "request": { "url": "https://video.blender.org/api/v1/videos/@source" },
+    "roadsPath": "",
+    "episodesPath": "$.files[0]",
+    "episodeNamePath": "$.resolution.label",
+    "episodeUrlPath": "$.fileUrl"
+  }
+}

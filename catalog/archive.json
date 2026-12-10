@@ -1,0 +1,618 @@
+[
+  {
+    "author": "",
+    "name": "1ANI",
+    "version": "1.4",
+    "api": 1,
+    "origin": "KazumiRules",
+    "website": "https://anime.d1dm.xyz/"
+  },
+  {
+    "author": "",
+    "name": "233dm",
+    "version": "1.0",
+    "api": 2,
+    "origin": "KazumiRules",
+    "website": "https://www.233dm.cc"
+  },
+  {
+    "author": "",
+    "name": "295yhw",
+    "version": "1.0",
+    "api": 4,
+    "origin": "KazumiRules",
+    "website": "https://www.295yhw.com/"
+  },
+  {
+    "author": "",
+    "name": "80tv",
+    "version": "1.0",
+    "api": 1,
+    "origin": "KazumiRules",
+    "website": "https://www.80s-tv.com/"
+  },
+  {
+    "author": "",
+    "name": "9ciyuan",
+    "version": "1.3",
+    "api": 1,
+    "origin": "KazumiRules",
+    "website": "https://www.jcydm1.com/"
+  },
+  {
+    "author": "",
+    "name": "aafun",
+    "version": "1.2",
+    "api": 4,
+    "origin": "KazumiRules",
+    "website": "https://www.moonci.com/"
+  },
+  {
+    "author": "",
+    "name": "akianime",
+    "version": "1.4",
+    "api": 4,
+    "origin": "KazumiRules",
+    "website": "https://www.akianime.cc/"
+  },
+  {
+    "author": "",
+    "name": "AnFuns",
+    "version": "0.1",
+    "api": 1,
+    "origin": "KazumiRules",
+    "website": "https://www.anfuns.org/"
+  },
+  {
+    "author": "",
+    "name": "anime7",
+    "version": "1.0",
+    "api": 4,
+    "origin": "KazumiRules",
+    "website": "https://anime7.top/"
+  },
+  {
+    "author": "",
+    "name": "ant",
+    "version": "0.0.2",
+    "api": 1,
+    "origin": "KazumiRules",
+    "website": "https://www.mayi520.org/"
+  },
+  {
+    "author": "",
+    "name": "aowu",
+    "version": "2.0",
+    "api": 6,
+    "origin": "KazumiRules",
+    "website": "https://www.aowu.tv/"
+  },
+  {
+    "author": "",
+    "name": "baimao",
+    "version": "1.0",
+    "api": 5,
+    "origin": "KazumiRules",
+    "website": "https://www.baimaodm.com/"
+  },
+  {
+    "author": "",
+    "name": "BF",
+    "version": "1.1",
+    "api": 1,
+    "origin": "KazumiRules",
+    "website": "https://bilfun.cc/"
+  },
+  {
+    "author": "",
+    "name": "bobodm",
+    "version": "1.0",
+    "api": 4,
+    "origin": "KazumiRules",
+    "website": "http://www.bobodm.com/"
+  },
+  {
+    "author": "",
+    "name": "brovod",
+    "version": "1.1",
+    "api": 2,
+    "origin": "KazumiRules",
+    "website": "https://www.brovod.com"
+  },
+  {
+    "author": "",
+    "name": "ciyuancheng",
+    "version": "2.0",
+    "api": 6,
+    "origin": "KazumiRules",
+    "website": "https://www.cycani.org/"
+  },
+  {
+    "author": "",
+    "name": "clicli",
+    "version": "0.5",
+    "api": 3,
+    "origin": "KazumiRules",
+    "website": "https://www.clicli.pro"
+  },
+  {
+    "author": "",
+    "name": "cyfz",
+    "version": "1.0",
+    "api": 4,
+    "origin": "KazumiRules",
+    "website": "https://www.cyfz.vip/"
+  },
+  {
+    "author": "",
+    "name": "dlma",
+    "version": "1.1",
+    "api": 4,
+    "origin": "KazumiRules",
+    "website": "https://www.dmla5.com/"
+  },
+  {
+    "author": "",
+    "name": "dmand",
+    "version": "1.1",
+    "api": 4,
+    "origin": "KazumiRules",
+    "website": "https://www.88dmw.com/"
+  },
+  {
+    "author": "",
+    "name": "dmghg",
+    "version": "1.0",
+    "api": 7,
+    "origin": "KazumiRules",
+    "website": "https://www.dmghg1.com/"
+  },
+  {
+    "author": "",
+    "name": "dms",
+    "version": "1.0",
+    "api": 2,
+    "origin": "KazumiRules",
+    "website": "https://www.agedms.com/"
+  },
+  {
+    "author": "",
+    "name": "eacg",
+    "version": "0.0.1",
+    "api": 1,
+    "origin": "KazumiRules",
+    "website": "https://eacg1.com"
+  },
+  {
+    "author": "",
+    "name": "enlie",
+    "version": "1.0",
+    "api": 5,
+    "origin": "KazumiRules",
+    "website": "https://enlienli.link/"
+  },
+  {
+    "author": "",
+    "name": "ezdmw",
+    "version": "1.2",
+    "api": 8,
+    "origin": "KazumiRules",
+    "website": "https://m.ezdmw.org/"
+  },
+  {
+    "author": "",
+    "name": "Fantuan",
+    "version": "2.0",
+    "api": 5,
+    "origin": "KazumiRules",
+    "website": "https://acgpost.com/"
+  },
+  {
+    "author": "",
+    "name": "fcdm",
+    "version": "1.0",
+    "api": 6,
+    "origin": "KazumiRules",
+    "website": "https://fcdm.org.cn/"
+  },
+  {
+    "author": "",
+    "name": "ffdm",
+    "version": "1.0",
+    "api": 4,
+    "origin": "KazumiRules",
+    "website": "https://www.ffdm.cc/"
+  },
+  {
+    "author": "",
+    "name": "FQDM",
+    "version": "2.0",
+    "api": 7,
+    "origin": "KazumiRules",
+    "website": "https://www.fqdm.cc/"
+  },
+  {
+    "author": "",
+    "name": "gpjda",
+    "version": "1.0",
+    "api": 5,
+    "origin": "KazumiRules",
+    "website": "https://www.gpjda.com/"
+  },
+  {
+    "author": "",
+    "name": "gugu3",
+    "version": "1.3",
+    "api": 5,
+    "origin": "KazumiRules",
+    "website": "https://www.gugu3.com/"
+  },
+  {
+    "author": "",
+    "name": "hfkzm",
+    "version": "1.1",
+    "api": 5,
+    "origin": "KazumiRules",
+    "website": "https://hfkzm.com/"
+  },
+  {
+    "author": "",
+    "name": "HZDM",
+    "version": "1.0",
+    "api": 1,
+    "origin": "KazumiRules",
+    "website": "https://www.huazidm.com/"
+  },
+  {
+    "author": "",
+    "name": "IF",
+    "version": "1.0",
+    "api": 1,
+    "origin": "KazumiRules",
+    "website": "https://www.lffun.com/"
+  },
+  {
+    "author": "",
+    "name": "jzsdm",
+    "version": "1.0",
+    "api": 4,
+    "origin": "KazumiRules",
+    "website": "https://www.jzsdm1.com/"
+  },
+  {
+    "author": "",
+    "name": "k8dm",
+    "version": "0.1",
+    "api": 4,
+    "origin": "KazumiRules",
+    "website": "https://k8dm.com"
+  },
+  {
+    "author": "",
+    "name": "kimani",
+    "version": "0.0.1",
+    "api": 1,
+    "origin": "KazumiRules",
+    "website": "https://kimani22.com"
+  },
+  {
+    "author": "",
+    "name": "libvio",
+    "version": "0.4",
+    "api": 4,
+    "origin": "KazumiRules",
+    "website": "https://www.libvio.cc/"
+  },
+  {
+    "author": "",
+    "name": "mandao",
+    "version": "1.3",
+    "api": 4,
+    "origin": "KazumiRules",
+    "website": "https://www.mengdao.tv/"
+  },
+  {
+    "author": "",
+    "name": "mcy",
+    "version": "1.0",
+    "api": 2,
+    "origin": "KazumiRules",
+    "website": "https://www.mcydh.com/"
+  },
+  {
+    "author": "",
+    "name": "mengfan",
+    "version": "1.2",
+    "api": 1,
+    "origin": "KazumiRules",
+    "website": "https://www.mfan.tv/"
+  },
+  {
+    "author": "",
+    "name": "mifun",
+    "version": "1.0",
+    "api": 4,
+    "origin": "KazumiRules",
+    "website": "https://mifun.tw/"
+  },
+  {
+    "author": "",
+    "name": "milimili",
+    "version": "1.0",
+    "api": 8,
+    "origin": "KazumiRules",
+    "website": "https://milimili.moe"
+  },
+  {
+    "author": "",
+    "name": "mitang",
+    "version": "0.0.2",
+    "api": 1,
+    "origin": "KazumiRules",
+    "website": "https://www.mitang.tv"
+  },
+  {
+    "author": "",
+    "name": "mitaodm",
+    "version": "1.0",
+    "api": 1,
+    "origin": "KazumiRules",
+    "website": "https://www.mitaodm.com/"
+  },
+  {
+    "author": "",
+    "name": "moefan",
+    "version": "1.0",
+    "api": 4,
+    "origin": "KazumiRules",
+    "website": "https://www.moefan.cc/"
+  },
+  {
+    "author": "",
+    "name": "MT",
+    "version": "1.0",
+    "api": 1,
+    "origin": "KazumiRules",
+    "website": "https://www.mutean.com/"
+  },
+  {
+    "author": "",
+    "name": "mwcy",
+    "version": "1.2",
+    "api": 4,
+    "origin": "KazumiRules",
+    "website": "https://www.mwcy.net/"
+  },
+  {
+    "author": "",
+    "name": "MXdm",
+    "version": "2.4",
+    "api": 5,
+    "origin": "KazumiRules",
+    "website": "https://www.dcc3.com"
+  },
+  {
+    "author": "",
+    "name": "nekodm",
+    "version": "1.2",
+    "api": 2,
+    "origin": "KazumiRules",
+    "website": "https://nekodm.com/"
+  },
+  {
+    "author": "",
+    "name": "NT",
+    "version": "1.2",
+    "api": 1,
+    "origin": "KazumiRules",
+    "website": "https://www.ntdm8.com/"
+  },
+  {
+    "author": "",
+    "name": "nyafun",
+    "version": "0.0.3",
+    "api": 3,
+    "origin": "KazumiRules",
+    "website": "https://www.nyadm.net/"
+  },
+  {
+    "author": "",
+    "name": "omofun",
+    "version": "1.0.1",
+    "api": 5,
+    "origin": "KazumiRules",
+    "website": "https://omofun.in/"
+  },
+  {
+    "author": "",
+    "name": "omofun03",
+    "version": "1.1",
+    "api": 5,
+    "origin": "KazumiRules",
+    "website": "https://omofun03.top/"
+  },
+  {
+    "author": "",
+    "name": "omofunz",
+    "version": "1.0",
+    "api": 2,
+    "origin": "KazumiRules",
+    "website": "https://omofunz.com/"
+  },
+  {
+    "author": "",
+    "name": "pekolove",
+    "version": "1.0",
+    "api": 2,
+    "origin": "KazumiRules",
+    "website": "https://acg.pekolove.net/"
+  },
+  {
+    "author": "",
+    "name": "qdm",
+    "version": "1.3",
+    "api": 4,
+    "origin": "KazumiRules",
+    "website": "https://www.qdm8.cc/"
+  },
+  {
+    "author": "",
+    "name": "qifun",
+    "version": "2.1",
+    "api": 7,
+    "origin": "KazumiRules",
+    "website": "https://www.qifun.cc/"
+  },
+  {
+    "author": "",
+    "name": "qimi",
+    "version": "1.2",
+    "api": 4,
+    "origin": "KazumiRules",
+    "website": "https://www.qimiqimi.net/"
+  },
+  {
+    "author": "",
+    "name": "qkan9",
+    "version": "1.0",
+    "api": 4,
+    "origin": "KazumiRules",
+    "website": "https://www.qkan9.com/"
+  },
+  {
+    "author": "",
+    "name": "skr",
+    "version": "0.5",
+    "api": 4,
+    "origin": "KazumiRules",
+    "website": "https://skr.skr1.cc:666/"
+  },
+  {
+    "author": "",
+    "name": "sorani",
+    "version": "1.0",
+    "api": 8,
+    "origin": "KazumiRules",
+    "website": "https://www.sorani.net/"
+  },
+  {
+    "author": "",
+    "name": "tt776b",
+    "version": "1.0",
+    "api": 4,
+    "origin": "KazumiRules",
+    "website": "https://www.tt776b.com/"
+  },
+  {
+    "author": "",
+    "name": "TvTFun",
+    "version": "1.3",
+    "api": 9,
+    "origin": "KazumiRules",
+    "website": "https://www.tvtfun.net"
+  },
+  {
+    "author": "",
+    "name": "WYDM",
+    "version": "1.2",
+    "api": 4,
+    "origin": "KazumiRules",
+    "website": "https://www.vdm5.com/"
+  },
+  {
+    "author": "",
+    "name": "xfdm",
+    "version": "2.1",
+    "api": 6,
+    "origin": "KazumiRules",
+    "website": "https://anime.xifanacg.com/"
+  },
+  {
+    "author": "",
+    "name": "xfdmneo",
+    "version": "1.1",
+    "api": 6,
+    "origin": "KazumiRules",
+    "website": "https://dm1.xfdm.pro/"
+  },
+  {
+    "author": "",
+    "name": "xfdmnext",
+    "version": "1.1",
+    "api": 8,
+    "origin": "KazumiRules",
+    "website": "https://next.xifanacg.com/"
+  },
+  {
+    "author": "",
+    "name": "xiaobao",
+    "version": "0.0.1",
+    "api": 1,
+    "origin": "KazumiRules",
+    "website": "https://www.xiaobaotv.app"
+  },
+  {
+    "author": "",
+    "name": "xiapidm",
+    "version": "1.0",
+    "api": 1,
+    "origin": "KazumiRules",
+    "website": "https://xiapidm.com/"
+  },
+  {
+    "author": "",
+    "name": "xigua",
+    "version": "1.0",
+    "api": 3,
+    "origin": "KazumiRules",
+    "website": "https://cn.xgcartoon.com/"
+  },
+  {
+    "author": "",
+    "name": "XY",
+    "version": "1.0",
+    "api": 1,
+    "origin": "KazumiRules",
+    "website": "https://www.xiyedm.com/"
+  },
+  {
+    "author": "",
+    "name": "yinghua",
+    "version": "1.2",
+    "api": 4,
+    "origin": "KazumiRules",
+    "website": "http://www.iyinghua.com/"
+  },
+  {
+    "author": "",
+    "name": "yishijie",
+    "version": "1.1",
+    "api": 4,
+    "origin": "KazumiRules",
+    "website": "https://www.dmmiku.com/"
+  },
+  {
+    "author": "",
+    "name": "ylsp",
+    "version": "1.1",
+    "api": 4,
+    "origin": "KazumiRules",
+    "website": "https://www.ylys.cc/"
+  },
+  {
+    "author": "",
+    "name": "ziyedm",
+    "version": "1.2",
+    "api": 1,
+    "origin": "KazumiRules",
+    "website": "https://www.ziyedm.com/"
+  },
+  {
+    "author": "",
+    "name": "zkk79",
+    "version": "1.0",
+    "api": 4,
+    "origin": "KazumiRules",
+    "website": "https://www.zkk79.com/"
+  }
+]

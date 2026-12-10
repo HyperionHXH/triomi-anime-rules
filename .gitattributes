@@ -1,0 +1,2 @@
+catalog/*.json -text
+custom/*.json text eol=lf
