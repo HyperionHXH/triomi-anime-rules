@@ -45,14 +45,14 @@
   },
   {
     "name": "DM84",
-    "version": "1.4",
+    "version": "1.5",
     "useNativePlayer": true,
     "antiCrawlerEnabled": false,
     "author": "",
-    "lastUpdate": 1770015775000,
+    "lastUpdate": 1797152170000,
     "api": 5,
     "origin": "KazumiRules",
-    "website": "https://dmbus.cc/"
+    "website": "https://dm84.top/"
   },
   {
     "name": "giriGiriLove",
@@ -166,5 +166,16 @@
     "api": 10,
     "origin": "KazumiRules",
     "website": "https://xzhacg.com"
+  },
+  {
+    "name": "zakoway",
+    "version": "1.1",
+    "useNativePlayer": true,
+    "antiCrawlerEnabled": false,
+    "author": "",
+    "lastUpdate": 1797140048000,
+    "api": 9,
+    "origin": "KazumiRules",
+    "website": "https://zakoway.com"
   }
 ]
