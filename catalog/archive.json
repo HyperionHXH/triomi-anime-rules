@@ -105,6 +105,14 @@
   },
   {
     "author": "",
+    "name": "bnl",
+    "version": "1.0",
+    "api": 10,
+    "origin": "KazumiRules",
+    "website": "https://bangumi.nl"
+  },
+  {
+    "author": "",
     "name": "bobodm",
     "version": "1.0",
     "api": 4,
