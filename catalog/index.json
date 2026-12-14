@@ -22,6 +22,17 @@
     "website": "https://www.agedm.io/"
   },
   {
+    "name": "cyfz",
+    "version": "1.1",
+    "useNativePlayer": true,
+    "antiCrawlerEnabled": false,
+    "author": "",
+    "lastUpdate": 1797219464000,
+    "api": 10,
+    "origin": "KazumiRules",
+    "website": "https://www.cyfz.org"
+  },
+  {
     "name": "dalvdm",
     "version": "1.2",
     "useNativePlayer": true,
@@ -44,6 +55,17 @@
     "website": "https://dm84.top/"
   },
   {
+    "name": "Fantuan",
+    "version": "3.0",
+    "useNativePlayer": true,
+    "antiCrawlerEnabled": false,
+    "author": "",
+    "lastUpdate": 1797221594000,
+    "api": 5,
+    "origin": "KazumiRules",
+    "website": "https://acgfta.com/"
+  },
+  {
     "name": "giriGiriLove",
     "version": "2.7",
     "useNativePlayer": true,
@@ -53,17 +75,6 @@
     "api": 9,
     "origin": "KazumiRules",
     "website": "https://ani.girigirilove.com"
-  },
-  {
-    "name": "huazidm",
-    "version": "1.0",
-    "useNativePlayer": true,
-    "antiCrawlerEnabled": false,
-    "author": "",
-    "lastUpdate": 1796476449000,
-    "api": 8,
-    "origin": "KazumiRules",
-    "website": "https://www.huazidm.com"
   },
   {
     "name": "LMM",

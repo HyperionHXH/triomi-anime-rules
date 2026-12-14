@@ -145,14 +145,6 @@
   },
   {
     "author": "",
-    "name": "cyfz",
-    "version": "1.0",
-    "api": 4,
-    "origin": "KazumiRules",
-    "website": "https://www.cyfz.vip/"
-  },
-  {
-    "author": "",
     "name": "dlma",
     "version": "1.1",
     "api": 4,
@@ -209,14 +201,6 @@
   },
   {
     "author": "",
-    "name": "Fantuan",
-    "version": "2.0",
-    "api": 5,
-    "origin": "KazumiRules",
-    "website": "https://acgpost.com/"
-  },
-  {
-    "author": "",
     "name": "fcdm",
     "version": "1.0",
     "api": 6,
@@ -262,6 +246,14 @@
     "api": 5,
     "origin": "KazumiRules",
     "website": "https://hfkzm.com/"
+  },
+  {
+    "author": "",
+    "name": "huazidm",
+    "version": "1.0",
+    "api": 8,
+    "origin": "KazumiRules",
+    "website": "https://www.huazidm.com"
   },
   {
     "author": "",
