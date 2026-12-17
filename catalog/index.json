@@ -22,6 +22,17 @@
     "website": "https://www.agedm.io/"
   },
   {
+    "name": "blbl",
+    "version": "1.0",
+    "useNativePlayer": true,
+    "antiCrawlerEnabled": false,
+    "author": "",
+    "lastUpdate": 1797516060000,
+    "api": 1,
+    "origin": "KazumiRules",
+    "website": "https://www.blbl.tv/"
+  },
+  {
     "name": "cyfz",
     "version": "1.1",
     "useNativePlayer": true,
