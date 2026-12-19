@@ -172,6 +172,15 @@
   {
     "author": "Triomi",
     "useNativePlayer": true,
+    "name": "triomi-delaware-stop-motion",
+    "version": "1.0",
+    "api": 9,
+    "origin": "Triomi",
+    "website": "https://archive.org/"
+  },
+  {
+    "author": "Triomi",
+    "useNativePlayer": true,
     "name": "triomi-fedi-classic-cartoons",
     "version": "1.0",
     "api": 9,
@@ -186,6 +195,15 @@
     "api": 4,
     "origin": "Triomi",
     "website": "https://www.haixingdmx.com/"
+  },
+  {
+    "author": "Triomi",
+    "useNativePlayer": true,
+    "name": "triomi-holistic-forge-animation",
+    "version": "1.0",
+    "api": 9,
+    "origin": "Triomi",
+    "website": "https://archive.org/"
   },
   {
     "author": "Triomi",

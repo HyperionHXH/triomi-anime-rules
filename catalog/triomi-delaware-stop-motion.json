@@ -1,0 +1,29 @@
+{
+  "api": "9",
+  "type": "anime",
+  "name": "triomi-delaware-stop-motion",
+  "version": "1.0",
+  "author": "Triomi",
+  "baseURL": "https://archive.org/",
+  "useNativePlayer": true,
+  "useWebview": false,
+  "searchMode": "api",
+  "chapterMode": "xpath",
+  "searchApiConfig": {
+    "request": {
+      "url": "https://archive.org/advancedsearch.php",
+      "query": {
+        "q": "mediatype:movies AND identifier:(ermoz_werld OR the_ermo_show OR mutilation_d_ermo OR ermo_jr) AND title:(@keyword)",
+        "fl": "identifier,title",
+        "rows": 4,
+        "output": "json"
+      }
+    },
+    "listPath": "$.response.docs[*]",
+    "namePath": "$.title",
+    "sourcePath": "$.identifier",
+    "sourceTemplate": "https://archive.org/details/@source"
+  },
+  "chapterRoads": "//a[starts-with(@href,'/download/') and contains(@href,'_512kb.mp4') and contains(@class,'download-pill')]",
+  "chapterResult": "."
+}

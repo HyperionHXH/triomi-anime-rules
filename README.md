@@ -20,6 +20,8 @@ GitHub Actions 每 15 分钟检查一次上游，实际执行时间取决于 Git
 - `triomi-fedi-classic-cartoons` 检索 [Fedi.Video 的动画频道](https://fedi.video/c/animation)中标注公版的作品。`Skeleton Dance`、`Mechanical Monsters`、`Steamboat Willie` 已在 Android 模拟器和 Windows 验证起播；公版状态以所在地法律为准。
 - `triomi-pencilmation` 收录 Ross Bollinger 在 Internet Archive 发布的 11 部早期《Pencilmation》短片，授权为 [CC BY-NC 2.5](https://creativecommons.org/licenses/by-nc/2.5/)。`First Episode`、`Turtles in Time` 已在 Android 模拟器和 Windows 验证起播。
 - `triomi-traniello-animation` 收录 Raffaella Traniello 发布的 6 部动画短片，署名和 CC 授权见各作品页面。[`Pasta`](https://archive.org/details/PastaAnimation)、[`Cristallino`](https://archive.org/details/Cristallino_201503) 已在 Android 模拟器和 Windows 验证起播。
+- `triomi-delaware-stop-motion` 收录 Delaware Based Productions 的 4 部 Ermo 定格动画短片，授权为 [CC BY-NC-SA 2.0](https://creativecommons.org/licenses/by-nc-sa/2.0/)。搜 `Ermo`；[Ermo Jr.](https://archive.org/details/ermo_jr) 与 [The Ermo Show](https://archive.org/details/the_ermo_show) 已在 Android 模拟器和 Windows 验证起播。
+- `triomi-holistic-forge-animation` 收录 [Holistic Forge Works 工作室](https://www.holisticforgeworks.com/art/)公开的 `CaptainFlamedog` 与 `E133_10` 两部实验短片，授权为 [CC BY-NC 2.5](https://creativecommons.org/licenses/by-nc/2.5/)。搜 `Holistic Forge`；两部均在 Android 模拟器和 Windows 验证起播。
 - `triomi-jibi` 检索 [叽哔动漫](https://www.jibi.cc/) 番剧目录。实测部分视频画面自带博彩广告，不是客户端弹幕。
 - `triomi-haixingdmx` 检索 [海星动漫](https://www.haixingdmx.com/) 番剧目录。实测「播放列表 6」能起播，个别分片曾请求失败。
 
