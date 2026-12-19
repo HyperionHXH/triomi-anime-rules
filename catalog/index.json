@@ -262,6 +262,15 @@
   {
     "author": "Triomi",
     "useNativePlayer": true,
+    "name": "triomi-jiujiu",
+    "version": "1.0",
+    "api": 4,
+    "origin": "Triomi",
+    "website": "https://www.jiujiudongman.com/"
+  },
+  {
+    "author": "Triomi",
+    "useNativePlayer": true,
     "name": "triomi-kapsenberg-raaijmakers",
     "version": "1.0",
     "api": 9,

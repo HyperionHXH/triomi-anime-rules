@@ -1,0 +1,17 @@
+{
+  "api": "4",
+  "type": "anime",
+  "name": "triomi-jiujiu",
+  "version": "1.0",
+  "author": "Triomi",
+  "baseURL": "https://www.jiujiudongman.com/",
+  "useNativePlayer": true,
+  "useWebview": true,
+  "useLegacyParser": true,
+  "searchURL": "https://www.jiujiudongman.com/vodsearch/-------------.html?wd=@keyword",
+  "searchList": "//h4/a[starts-with(@href,'/voddetail/')]",
+  "searchName": ".",
+  "searchResult": ".",
+  "chapterRoads": "//ul[contains(@class,'sort-list')]",
+  "chapterResult": "//li/a[starts-with(@href,'/vodplay/')]"
+}
