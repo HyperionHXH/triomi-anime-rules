@@ -1,0 +1,29 @@
+{
+  "api": "9",
+  "type": "anime",
+  "name": "triomi-nina-paley",
+  "version": "1.0",
+  "author": "Triomi",
+  "baseURL": "https://archive.org/",
+  "useNativePlayer": true,
+  "useWebview": false,
+  "searchMode": "api",
+  "chapterMode": "xpath",
+  "searchApiConfig": {
+    "request": {
+      "url": "https://archive.org/advancedsearch.php",
+      "query": {
+        "q": "mediatype:movies AND (identifier:Sita_Sings_the_Blues OR identifier:sedermasochism) AND title:(@keyword)",
+        "fl": "identifier,title",
+        "rows": 2,
+        "output": "json"
+      }
+    },
+    "listPath": "$.response.docs[*]",
+    "namePath": "$.title",
+    "sourcePath": "$.identifier",
+    "sourceTemplate": "https://archive.org/details/@source"
+  },
+  "chapterRoads": "//a[@href='/download/Sita_Sings_the_Blues/Sita_Sings_the_Blues_small.mp4' or @href='/download/sedermasochism/Seder-Masochism%20final%2005-18-18_720p.mp4']",
+  "chapterResult": "."
+}

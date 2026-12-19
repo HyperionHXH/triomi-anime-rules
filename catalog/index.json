@@ -197,6 +197,15 @@
     "website": "https://peertube.touhoppai.moe"
   },
   {
+    "author": "Triomi",
+    "useNativePlayer": true,
+    "name": "triomi-nina-paley",
+    "version": "1.0",
+    "api": 9,
+    "origin": "Triomi",
+    "website": "https://archive.org/"
+  },
+  {
     "name": "xzh",
     "version": "1.0",
     "useNativePlayer": true,

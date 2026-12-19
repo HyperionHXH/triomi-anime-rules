@@ -16,6 +16,7 @@ GitHub Actions 每 15 分钟检查一次上游，实际执行时间取决于 Git
 - `triomi-morevna-animation` 检索 Morevna Project 的开放动画频道。可用 `Pepper` 搜索《Pepper & Carrot》。[工作室](https://morevnaproject.org/) · [播放频道](https://peertube.touhoppai.moe/c/9e950da8-5f2f-481c-b81c-185734bf62eb/videos)
 - `triomi-commons-classic-anime` 检索 [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Anime_videos) 中标记为日本公版的经典动画。可用 `Monkey King`、`Kobu-tori` 搜索；这两部已在 Android 和 Windows 验证起播。影片版权状态和署名以各文件页面为准。搜索服务偶尔繁忙，不适合查找当季番剧。
 - `triomi-bloodspell` 只检索 Strange Company 通过 Internet Archive 发布的 [BloodSpell](https://archive.org/details/BloodSpell_Episode_1) 独立动画剧集；授权及署名见各集页面。可用 `Episode 4` 搜索。已用 Android 模拟器和 Windows 验证本集可起播；Windows 验收使用现有网络代理，直连媒体超时。
+- `triomi-nina-paley` 仅收录 Nina Paley 官方发布的两部动画长片：[Sita Sings the Blues](https://www.sitasingstheblues.com/watch.html)（搜 `Blues`）和 [Seder Masochism](https://sedermasochism.com/download/)（搜 `Seder`）。两部均在 Android 模拟器和 Windows 验证起播；Windows 验收使用现有网络代理。[Sita 的配乐条款](https://www.sitasingstheblues.com/license.html#restrictions)另有约束。
 - `triomi-jibi` 检索 [叽哔动漫](https://www.jibi.cc/) 番剧目录。实测部分视频画面自带博彩广告，不是客户端弹幕。
 - `triomi-haixingdmx` 检索 [海星动漫](https://www.haixingdmx.com/) 番剧目录。实测「播放列表 6」能起播，个别分片曾请求失败。
 
