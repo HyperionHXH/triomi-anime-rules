@@ -1,0 +1,16 @@
+{
+  "api": "4",
+  "type": "anime",
+  "name": "triomi-xdm",
+  "version": "1.0",
+  "author": "Triomi",
+  "baseURL": "https://xdmdm.com/",
+  "useNativePlayer": true,
+  "useWebview": true,
+  "searchURL": "https://xdmdm.com/search?q=@keyword",
+  "searchList": "//a[@class='card' and starts-with(@href,'/videos/')]",
+  "searchName": "//h3[@class='card-title']",
+  "searchResult": ".",
+  "chapterRoads": "//div[@class='episode-grid']",
+  "chapterResult": "//a[@class='episode-chip' and starts-with(@href,'/watch/')]"
+}

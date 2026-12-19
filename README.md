@@ -37,6 +37,7 @@ GitHub Actions 每 15 分钟检查一次上游，实际执行时间取决于 Git
 - `triomi-jibi` 检索 [叽哔动漫](https://www.jibi.cc/) 番剧目录。实测部分视频画面自带博彩广告，不是客户端弹幕。
 - `triomi-haixingdmx` 检索 [海星动漫](https://www.haixingdmx.com/) 番剧目录。实测「播放列表 6」能起播，个别分片曾请求失败。
 - `triomi-jiujiu` 检索 [久久动漫](https://www.jiujiudongman.com/) 的公开番剧目录。手动导入后用 `葬送的芙莉莲` 验证搜索、28 集目录和第 1 集起播，覆盖 Android 模拟器与 Windows。
+- `triomi-xdm` 和 `triomi-dmbus` 分别检索 [XDM 动漫](https://xdmdm.com/) 与 [动漫巴士](https://dmbus.cc/)。用 `芙莉莲` 验证搜索、分集目录及第 1 集起播，覆盖 Android 模拟器与 Windows。
 
 上游现役表示规则仍在 KazumiRules 目录。实际搜索和播放取决于站点、地区和播放器支持。
 规则更新不需要重新安装 Triomi。在应用内刷新仓库查看新增规则；已安装来源可在「番剧规则与来源」检查更新。

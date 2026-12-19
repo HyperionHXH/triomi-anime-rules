@@ -199,6 +199,15 @@
   {
     "author": "Triomi",
     "useNativePlayer": true,
+    "name": "triomi-dmbus",
+    "version": "1.0",
+    "api": 4,
+    "origin": "Triomi",
+    "website": "https://dmbus.cc/"
+  },
+  {
+    "author": "Triomi",
+    "useNativePlayer": true,
     "name": "triomi-fedi-classic-cartoons",
     "version": "1.0",
     "api": 9,
@@ -366,6 +375,15 @@
     "api": 9,
     "origin": "Triomi",
     "website": "https://wellcomecollection.org/"
+  },
+  {
+    "author": "Triomi",
+    "useNativePlayer": true,
+    "name": "triomi-xdm",
+    "version": "1.0",
+    "api": 4,
+    "origin": "Triomi",
+    "website": "https://xdmdm.com/"
   },
   {
     "name": "xzh",

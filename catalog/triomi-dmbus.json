@@ -1,0 +1,17 @@
+{
+  "api": "4",
+  "type": "anime",
+  "name": "triomi-dmbus",
+  "version": "1.0",
+  "author": "Triomi",
+  "baseURL": "https://dmbus.cc/",
+  "useNativePlayer": true,
+  "useWebview": true,
+  "useLegacyParser": true,
+  "searchURL": "https://dmbus.cc/s----------.html?wd=@keyword",
+  "searchList": "//a[@class='title' and starts-with(@href,'/v/')]",
+  "searchName": ".",
+  "searchResult": ".",
+  "chapterRoads": "//ul[contains(@class,'play_list')]",
+  "chapterResult": "//li/a[starts-with(@href,'/p/')]"
+}
