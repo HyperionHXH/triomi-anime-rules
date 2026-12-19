@@ -1,0 +1,49 @@
+{
+  "api": "9",
+  "type": "anime",
+  "name": "triomi-commons-classic-anime",
+  "version": "1.0",
+  "author": "Triomi",
+  "baseURL": "https://commons.wikimedia.org/",
+  "userAgent": "Triomi (https://github.com/HyperionHXH/triomi)",
+  "useNativePlayer": true,
+  "useWebview": true,
+  "searchMode": "api",
+  "chapterMode": "api",
+  "searchApiConfig": {
+    "request": {
+      "url": "https://commons.wikimedia.org/w/api.php",
+      "query": {
+        "action": "query",
+        "format": "json",
+        "formatversion": 2,
+        "generator": "search",
+        "gsrnamespace": 6,
+        "gsrsearch": "incategory:\"Anime videos\" incategory:\"PD-Japan-film\" @keyword",
+        "gsrlimit": 5,
+        "prop": "imageinfo",
+        "iiprop": "url"
+      }
+    },
+    "listPath": "$.query.pages[*]",
+    "namePath": "$.title",
+    "sourcePath": "$.pageid"
+  },
+  "chapterApiConfig": {
+    "request": {
+      "url": "https://commons.wikimedia.org/w/api.php",
+      "query": {
+        "action": "query",
+        "format": "json",
+        "formatversion": 2,
+        "pageids": "@source",
+        "prop": "imageinfo",
+        "iiprop": "url"
+      }
+    },
+    "roadsPath": "",
+    "episodesPath": "$.query.pages[*]",
+    "episodeNamePath": "$.title",
+    "episodeUrlPath": "$.imageinfo[0].descriptionurl"
+  }
+}

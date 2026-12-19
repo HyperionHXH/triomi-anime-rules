@@ -154,6 +154,15 @@
   {
     "author": "Triomi",
     "useNativePlayer": true,
+    "name": "triomi-commons-classic-anime",
+    "version": "1.0",
+    "api": 9,
+    "origin": "Triomi",
+    "website": "https://commons.wikimedia.org/"
+  },
+  {
+    "author": "Triomi",
+    "useNativePlayer": true,
     "name": "triomi-haixingdmx",
     "version": "1.0",
     "api": 4,
