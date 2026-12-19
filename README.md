@@ -25,6 +25,7 @@ GitHub Actions 每 15 分钟检查一次上游，实际执行时间取决于 Git
 - `triomi-kapsenberg-raaijmakers` 收录 Filmcollectief 发布的 5 部荷兰动画短片，授权为 [CC BY-ND 3.0](https://creativecommons.org/licenses/by-nd/3.0/)。[`Forbidden Fruit`](https://archive.org/details/animation-forbidden-fruit)、[`Flower Power`](https://archive.org/details/animation-flower-power) 已在 Android 模拟器和 Windows 验证起播。
 - `triomi-nasa-lucy` 从 [NASA 官方视频库](https://images.nasa.gov/) 检索《Lucy’s Journey》航天科普动画，不提供当季番剧。搜 `Lucy`、`Launch` 或 `Instruments`；第 1、4 集已在 Android 模拟器和 Windows 验证起播。[NASA 媒体使用条款](https://www.nasa.gov/nasa-brand-center/images-and-media/)。
 - `triomi-fsfe-ada` 检索 [FSFE 发布的《Ada & Zangemann》动画电影](https://fsfe.org/activities/ada-zangemann/movie.html)。搜 `Ada`；英语和德语版已在 Android 模拟器和 Windows 验证起播。
+- `triomi-horscine-animation` 检索 [HorsCiné 动画目录](https://horscine.org/technique/animation/)，通过站方嵌入播放器获取视频。`Bendito`（第 II 部）和 `baron de crac` 已在 Android 模拟器和 Windows 验证起播；[作品授权说明](https://horscine.org/licences/)。
 - `triomi-jibi` 检索 [叽哔动漫](https://www.jibi.cc/) 番剧目录。实测部分视频画面自带博彩广告，不是客户端弹幕。
 - `triomi-haixingdmx` 检索 [海星动漫](https://www.haixingdmx.com/) 番剧目录。实测「播放列表 6」能起播，个别分片曾请求失败。
 

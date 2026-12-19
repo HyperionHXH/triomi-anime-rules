@@ -1,0 +1,16 @@
+{
+  "api": "9",
+  "type": "anime",
+  "name": "triomi-horscine-animation",
+  "version": "1.0",
+  "author": "Triomi",
+  "baseURL": "https://horscine.org/",
+  "useNativePlayer": true,
+  "useWebview": true,
+  "searchURL": "https://horscine.org/film/?s=@keyword&s_technique%5B%5D=animation&affichage=liste",
+  "searchList": "//article[contains(@class,'film__container')]/descendant::h3/a",
+  "searchName": ".",
+  "searchResult": ".",
+  "chapterRoads": "//body",
+  "chapterResult": "//iframe[starts-with(@src,'https://videos.domainepublic.net/videos/embed/')]/@src"
+}
