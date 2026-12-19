@@ -22,6 +22,8 @@ GitHub Actions 每 15 分钟检查一次上游，实际执行时间取决于 Git
 - `triomi-traniello-animation` 收录 Raffaella Traniello 发布的 6 部动画短片，署名和 CC 授权见各作品页面。[`Pasta`](https://archive.org/details/PastaAnimation)、[`Cristallino`](https://archive.org/details/Cristallino_201503) 已在 Android 模拟器和 Windows 验证起播。
 - `triomi-delaware-stop-motion` 收录 Delaware Based Productions 的 4 部 Ermo 定格动画短片，授权为 [CC BY-NC-SA 2.0](https://creativecommons.org/licenses/by-nc-sa/2.0/)。搜 `Ermo`；[Ermo Jr.](https://archive.org/details/ermo_jr) 与 [The Ermo Show](https://archive.org/details/the_ermo_show) 已在 Android 模拟器和 Windows 验证起播。
 - `triomi-holistic-forge-animation` 收录 [Holistic Forge Works 工作室](https://www.holisticforgeworks.com/art/)公开的 `CaptainFlamedog` 与 `E133_10` 两部实验短片，授权为 [CC BY-NC 2.5](https://creativecommons.org/licenses/by-nc/2.5/)。搜 `Holistic Forge`；两部均在 Android 模拟器和 Windows 验证起播。
+- `triomi-kapsenberg-raaijmakers` 收录 Filmcollectief 发布的 5 部荷兰动画短片，授权为 [CC BY-ND 3.0](https://creativecommons.org/licenses/by-nd/3.0/)。[`Forbidden Fruit`](https://archive.org/details/animation-forbidden-fruit)、[`Flower Power`](https://archive.org/details/animation-flower-power) 已在 Android 模拟器和 Windows 验证起播。
+- `triomi-nasa-lucy` 从 [NASA 官方视频库](https://images.nasa.gov/) 检索《Lucy’s Journey》航天科普动画，不提供当季番剧。搜 `Lucy`、`Launch` 或 `Instruments`；第 1、4 集已在 Android 模拟器和 Windows 验证起播。[NASA 媒体使用条款](https://www.nasa.gov/nasa-brand-center/images-and-media/)。
 - `triomi-jibi` 检索 [叽哔动漫](https://www.jibi.cc/) 番剧目录。实测部分视频画面自带博彩广告，不是客户端弹幕。
 - `triomi-haixingdmx` 检索 [海星动漫](https://www.haixingdmx.com/) 番剧目录。实测「播放列表 6」能起播，个别分片曾请求失败。
 

@@ -217,11 +217,29 @@
   {
     "author": "Triomi",
     "useNativePlayer": true,
+    "name": "triomi-kapsenberg-raaijmakers",
+    "version": "1.0",
+    "api": 9,
+    "origin": "Triomi",
+    "website": "https://archive.org/"
+  },
+  {
+    "author": "Triomi",
+    "useNativePlayer": true,
     "name": "triomi-morevna-animation",
     "version": "1.0",
     "api": 9,
     "origin": "Triomi",
     "website": "https://peertube.touhoppai.moe"
+  },
+  {
+    "author": "Triomi",
+    "useNativePlayer": true,
+    "name": "triomi-nasa-lucy",
+    "version": "1.0",
+    "api": 9,
+    "origin": "Triomi",
+    "website": "https://images.nasa.gov/"
   },
   {
     "author": "Triomi",

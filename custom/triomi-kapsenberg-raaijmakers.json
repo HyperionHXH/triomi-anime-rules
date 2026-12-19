@@ -1,0 +1,29 @@
+{
+  "api": "9",
+  "type": "anime",
+  "name": "triomi-kapsenberg-raaijmakers",
+  "version": "1.0",
+  "author": "Triomi",
+  "baseURL": "https://archive.org/",
+  "useNativePlayer": true,
+  "useWebview": false,
+  "searchMode": "api",
+  "chapterMode": "xpath",
+  "searchApiConfig": {
+    "request": {
+      "url": "https://archive.org/advancedsearch.php",
+      "query": {
+        "q": "mediatype:movies AND identifier:(animation-flower-power OR animation-forbidden-fruit OR animation-sample-without-value OR animation-spider OR filmcollectief-cartoon-hearttransplant) AND title:(@keyword)",
+        "fl": "identifier,title",
+        "rows": 5,
+        "output": "json"
+      }
+    },
+    "listPath": "$.response.docs[*]",
+    "namePath": "$.title",
+    "sourcePath": "$.identifier",
+    "sourceTemplate": "https://archive.org/details/@source"
+  },
+  "chapterRoads": "//a[starts-with(@href,'/download/') and contains(@href,'_512kb.mp4') and contains(@class,'download-pill')]",
+  "chapterResult": "."
+}

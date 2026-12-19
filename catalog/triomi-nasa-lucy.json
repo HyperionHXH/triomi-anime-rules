@@ -1,0 +1,32 @@
+{
+  "api": "9",
+  "type": "anime",
+  "name": "triomi-nasa-lucy",
+  "version": "1.0",
+  "author": "Triomi",
+  "baseURL": "https://images.nasa.gov/",
+  "useNativePlayer": true,
+  "useWebview": false,
+  "searchMode": "api",
+  "searchApiConfig": {
+    "request": {
+      "url": "https://images-api.nasa.gov/search",
+      "query": { "title": "Lucy: Ep", "keywords": "Lucy", "media_type": "video", "q": "@keyword", "page_size": 20 }
+    },
+    "listPath": "$.collection.items[*].data[0]",
+    "namePath": "$.title",
+    "sourcePath": "$.nasa_id"
+  },
+  "chapterMode": "api",
+  "chapterApiConfig": {
+    "request": {
+      "url": "https://images-api.nasa.gov/search",
+      "query": { "nasa_id": "@source", "media_type": "video" }
+    },
+    "roadsPath": "",
+    "episodesPath": "$.collection.items[*].data[0]",
+    "episodeNamePath": "$.title",
+    "episodeUrlPath": "",
+    "episodePage": { "url": "https://images-assets.nasa.gov/video/@source/@source~medium.mp4" }
+  }
+}
