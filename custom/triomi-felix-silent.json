@@ -1,0 +1,29 @@
+{
+  "api": "9",
+  "type": "anime",
+  "name": "triomi-felix-silent",
+  "version": "1.0",
+  "author": "Triomi",
+  "baseURL": "https://archive.org/",
+  "useNativePlayer": true,
+  "useWebview": false,
+  "searchMode": "api",
+  "chapterMode": "xpath",
+  "searchApiConfig": {
+    "request": {
+      "url": "https://archive.org/advancedsearch.php",
+      "query": {
+        "q": "mediatype:movies AND identifier:(FelixFrolicsAtTheCircus1920 OR FelixSureLockedHomes1928 OR FelixComicalamities1928 OR FelixTheCatFelixInHollywood1923) AND title:(@keyword)",
+        "fl": "identifier,title",
+        "rows": 4,
+        "output": "json"
+      }
+    },
+    "listPath": "$.response.docs[*]",
+    "namePath": "$.title",
+    "sourcePath": "$.identifier",
+    "sourceTemplate": "https://archive.org/details/@source"
+  },
+  "chapterRoads": "//section[contains(@class,'item-download-options')]",
+  "chapterResult": "//a[starts-with(@href,'/download/Felix') and contains(@href,'.mp4') and contains(@class,'download-pill')]"
+}

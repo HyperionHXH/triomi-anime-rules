@@ -1,0 +1,28 @@
+{
+  "api": "9",
+  "type": "anime",
+  "name": "triomi-wellcome-animated-shorts",
+  "version": "1.0",
+  "author": "Triomi",
+  "baseURL": "https://wellcomecollection.org/",
+  "useNativePlayer": true,
+  "useWebview": false,
+  "searchMode": "api",
+  "searchApiConfig": {
+    "request": {
+      "url": "https://api.wellcomecollection.org/catalogue/v2/works",
+      "query": { "identifiers": "b16763506,b16758948", "include": "identifiers", "query": "@keyword", "pageSize": 2 }
+    },
+    "listPath": "$.results[*]",
+    "namePath": "$.title",
+    "sourcePath": "$.identifiers[0].value"
+  },
+  "chapterMode": "api",
+  "chapterApiConfig": {
+    "request": { "url": "https://iiif.wellcomecollection.org/presentation/v3/@source" },
+    "roadsPath": "",
+    "episodesPath": "$.items[*].items[*].items[*].body.items[0]",
+    "episodeNamePath": "$.label.en[0]",
+    "episodeUrlPath": "$.id"
+  }
+}

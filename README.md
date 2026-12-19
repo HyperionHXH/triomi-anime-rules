@@ -28,6 +28,12 @@ GitHub Actions 每 15 分钟检查一次上游，实际执行时间取决于 Git
 - `triomi-horscine-animation` 检索 [HorsCiné 动画目录](https://horscine.org/technique/animation/)，通过站方嵌入播放器获取视频。`Bendito`（第 II 部）和 `baron de crac` 已在 Android 模拟器和 Windows 验证起播；[作品授权说明](https://horscine.org/licences/)。
 - `triomi-mccay-silent-animation` 收录 Winsor McCay 的四部早期无声动画。`Little Nemo` 和 `Gertie` 已在 Android 模拟器和 Windows 验证起播。[美国国会图书馆的早期动画资料](https://www.loc.gov/collections/origins-of-american-animation/about-this-collection/)。
 - `triomi-prelinger-animation` 收录 [Prelinger 档案馆](https://archive.org/details/prelinger) 明确标记为公版的四部早期动画。`Junior Raindrop` 和 `Cinderella` 已在 Android 模拟器和 Windows 验证起播。[档案馆的授权说明](https://www.prelinger.com/prelarch.html)。
+- `triomi-wellcome-animated-shorts` 检索 Wellcome Collection 的两部科普动画，均按馆方标注的 CC BY-NC 4.0 发布：[`Kate's party`](https://wellcomecollection.org/works/be6gwe5a)、[`The germ who came to dinner`](https://wellcomecollection.org/works/kf2sk7nv)。两部已在 Android 模拟器和 Windows 验证起播。
+- `triomi-chomon-stop-motion` 收录 Segundo de Chomón 的四部早期定格与特技短片。[`Hotel`](https://archive.org/details/ElHotelElectrico) 和 [`Bob`](https://archive.org/details/LeThtrelectriqueDeBob) 已在两端验证起播。
+- `triomi-private-snafu` 收录 [Private Snafu 历史动画](https://archive.org/details/private-snafu-collection)，包含时代偏见。搜 `Snafu`；`Spies` 和 `Malaria Mike` 已在两端验证起播。
+- `triomi-starewicz-silent-animation` 收录 Ladislas Starewicz 的三部早期定格动画。`Revenge`、`Grasshopper`、`Leukanida` 三部已在两端验证起播；只列一个播放版本。
+- `triomi-felix-silent` 收录四部早期《Felix the Cat》短片，部分版本带后配音乐。`Circus`、`Comicalamities` 已在两端验证起播。
+- `triomi-alice-comedies` 收录两部早期《Alice Comedies》短片，`Wonderland` 和 `Stung` 均已在两端验证起播。
 - `triomi-jibi` 检索 [叽哔动漫](https://www.jibi.cc/) 番剧目录。实测部分视频画面自带博彩广告，不是客户端弹幕。
 - `triomi-haixingdmx` 检索 [海星动漫](https://www.haixingdmx.com/) 番剧目录。实测「播放列表 6」能起播，个别分片曾请求失败。
 

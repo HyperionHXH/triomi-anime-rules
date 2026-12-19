@@ -1,0 +1,29 @@
+{
+  "api": "9",
+  "type": "anime",
+  "name": "triomi-starewicz-silent-animation",
+  "version": "1.0",
+  "author": "Triomi",
+  "baseURL": "https://archive.org/",
+  "useNativePlayer": true,
+  "useWebview": false,
+  "searchMode": "api",
+  "chapterMode": "xpath",
+  "searchApiConfig": {
+    "request": {
+      "url": "https://archive.org/advancedsearch.php",
+      "query": {
+        "q": "mediatype:movies AND identifier:(TheCameramansRevenge OR LadislasStarevichTheAntAndTheGrasshopper1911 OR 1912LadislasStarevichTheBeautifulLeukanida.3gp) AND title:(@keyword)",
+        "fl": "identifier,title",
+        "rows": 3,
+        "output": "json"
+      }
+    },
+    "listPath": "$.response.docs[*]",
+    "namePath": "$.title",
+    "sourcePath": "$.identifier",
+    "sourceTemplate": "https://archive.org/details/@source"
+  },
+  "chapterRoads": "//section[contains(@class,'item-download-options')]",
+  "chapterResult": "//a[contains(@class,'download-pill')][@href='/download/TheCameramansRevenge/TheCameramansRevenge_512kb.mp4' or @href='/download/LadislasStarevichTheAntAndTheGrasshopper1911/Ladislas%20Starevich%20-%20The%20Ant%20And%20The%20Grasshopper%20%281911%29.mp4' or @href='/download/1912LadislasStarevichTheBeautifulLeukanida.3gp/1912%20Ladislas%20Starevich%20-%20The%20Beautiful%20Leukanida.mp4']"
+}

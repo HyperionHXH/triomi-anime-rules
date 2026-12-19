@@ -145,6 +145,15 @@
   {
     "author": "Triomi",
     "useNativePlayer": true,
+    "name": "triomi-alice-comedies",
+    "version": "1.0",
+    "api": 9,
+    "origin": "Triomi",
+    "website": "https://archive.org/"
+  },
+  {
+    "author": "Triomi",
+    "useNativePlayer": true,
     "name": "triomi-blender-open-movies",
     "version": "1.0",
     "api": 9,
@@ -155,6 +164,15 @@
     "author": "Triomi",
     "useNativePlayer": true,
     "name": "triomi-bloodspell",
+    "version": "1.0",
+    "api": 9,
+    "origin": "Triomi",
+    "website": "https://archive.org/"
+  },
+  {
+    "author": "Triomi",
+    "useNativePlayer": true,
+    "name": "triomi-chomon-stop-motion",
     "version": "1.0",
     "api": 9,
     "origin": "Triomi",
@@ -186,6 +204,15 @@
     "api": 9,
     "origin": "Triomi",
     "website": "https://fedi.video/"
+  },
+  {
+    "author": "Triomi",
+    "useNativePlayer": true,
+    "name": "triomi-felix-silent",
+    "version": "1.0",
+    "api": 9,
+    "origin": "Triomi",
+    "website": "https://archive.org/"
   },
   {
     "author": "Triomi",
@@ -298,11 +325,38 @@
   {
     "author": "Triomi",
     "useNativePlayer": true,
+    "name": "triomi-private-snafu",
+    "version": "1.0",
+    "api": 9,
+    "origin": "Triomi",
+    "website": "https://archive.org/"
+  },
+  {
+    "author": "Triomi",
+    "useNativePlayer": true,
+    "name": "triomi-starewicz-silent-animation",
+    "version": "1.0",
+    "api": 9,
+    "origin": "Triomi",
+    "website": "https://archive.org/"
+  },
+  {
+    "author": "Triomi",
+    "useNativePlayer": true,
     "name": "triomi-traniello-animation",
     "version": "1.0",
     "api": 9,
     "origin": "Triomi",
     "website": "https://archive.org/"
+  },
+  {
+    "author": "Triomi",
+    "useNativePlayer": true,
+    "name": "triomi-wellcome-animated-shorts",
+    "version": "1.0",
+    "api": 9,
+    "origin": "Triomi",
+    "website": "https://wellcomecollection.org/"
   },
   {
     "name": "xzh",
