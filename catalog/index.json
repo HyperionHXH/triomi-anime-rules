@@ -99,6 +99,17 @@
     "website": "https://www.lmm21.com"
   },
   {
+    "name": "lzizy",
+    "version": "1.0.1",
+    "useNativePlayer": true,
+    "antiCrawlerEnabled": false,
+    "author": "",
+    "lastUpdate": 1797654252000,
+    "api": 10,
+    "origin": "KazumiRules",
+    "website": "https://lzizy.net/"
+  },
+  {
     "name": "mgnacg",
     "version": "1.2",
     "useNativePlayer": true,
