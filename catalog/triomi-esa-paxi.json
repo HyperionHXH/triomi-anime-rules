@@ -1,0 +1,22 @@
+{
+  "api": "9",
+  "type": "anime",
+  "name": "triomi-esa-paxi",
+  "version": "1.0",
+  "author": "Triomi",
+  "baseURL": "https://www.esa.int/",
+  "useNativePlayer": true,
+  "useWebview": false,
+  "searchMode": "api",
+  "searchApiConfig": {
+    "request": {
+      "url": "https://www.esa.int/api/search",
+      "query": { "q": "@keyword", "subjects": "6597", "category": "multimedia", "contentType": "video" }
+    },
+    "listPath": "$.hits.videos.results[*]",
+    "namePath": "$.title",
+    "sourcePath": "$.cta[1].url"
+  },
+  "chapterRoads": "//main",
+  "chapterResult": "//div[@data-source='self']/@data-video-id"
+}

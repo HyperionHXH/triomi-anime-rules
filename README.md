@@ -43,6 +43,9 @@ GitHub Actions 每 15 分钟检查一次上游，实际执行时间取决于 Git
 - `triomi-windmill` 检索 [风车动漫(p)](https://www.fcdmcb.top/)。《葬送的芙莉莲》第 1 集以站内第二条线路在两端验证起播。
 - `triomi-lunatics-animation` 检索 [Lunatics! 官方频道](https://tv.filmfreedom.net/c/lunatics_project)。`Textless Lunatics Pilot Opening`（CC BY-SA 4.0）已在两端验证起播；频道也包含制作花絮。
 - `triomi-dora-video` 检索 [哆啦新番社](https://www.dora-video.cn/) 的哆啦 A 梦合集。搜 `新番`，第 897 集已在 Android 模拟器与 Windows 验证起播。
+- `triomi-esa-paxi` 检索 [欧洲航天局的 Paxi 科普动画](https://www.esa.int/media-collection/paxi-animations)。搜 `Paxi`；`Paxi explores ice` 和 `Paxi explores exoplanets!` 已在 Android 模拟器与 Windows 验证起播。作品使用以 [ESA 媒体条款](https://www.esa.int/terms-and-conditions/terms-and-conditions-for-images-and-videos) 为准。
+
+按目录站点去重，自维护规则覆盖 20 个不在上游目录里的站点。Internet Archive 上的多个作品目录只计一个；`triomi-dmbus` 不重复计入。这 20 个站点既有追番目录，也有经典动画档案、原创频道和科普动画，不等于 20 个当季新番站。
 
 上游现役表示规则仍在 KazumiRules 目录。实际搜索和播放取决于站点、地区和播放器支持。
 规则更新不需要重新安装 Triomi。在应用内刷新仓库查看新增规则；已安装来源可在「番剧规则与来源」检查更新。

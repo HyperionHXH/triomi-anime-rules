@@ -226,6 +226,15 @@
   {
     "author": "Triomi",
     "useNativePlayer": true,
+    "name": "triomi-esa-paxi",
+    "version": "1.0",
+    "api": 9,
+    "origin": "Triomi",
+    "website": "https://www.esa.int/"
+  },
+  {
+    "author": "Triomi",
+    "useNativePlayer": true,
     "name": "triomi-fedi-classic-cartoons",
     "version": "1.0",
     "api": 9,
