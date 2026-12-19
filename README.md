@@ -18,6 +18,8 @@ GitHub Actions 每 15 分钟检查一次上游，实际执行时间取决于 Git
 - `triomi-bloodspell` 只检索 Strange Company 通过 Internet Archive 发布的 [BloodSpell](https://archive.org/details/BloodSpell_Episode_1) 独立动画剧集；授权及署名见各集页面。可用 `Episode 4` 搜索。已用 Android 模拟器和 Windows 验证本集可起播；Windows 验收使用现有网络代理，直连媒体超时。
 - `triomi-nina-paley` 仅收录 Nina Paley 官方发布的两部动画长片：[Sita Sings the Blues](https://www.sitasingstheblues.com/watch.html)（搜 `Blues`）和 [Seder Masochism](https://sedermasochism.com/download/)（搜 `Seder`）。两部均在 Android 模拟器和 Windows 验证起播；Windows 验收使用现有网络代理。[Sita 的配乐条款](https://www.sitasingstheblues.com/license.html#restrictions)另有约束。
 - `triomi-fedi-classic-cartoons` 检索 [Fedi.Video 的动画频道](https://fedi.video/c/animation)中标注公版的作品。`Skeleton Dance`、`Mechanical Monsters`、`Steamboat Willie` 已在 Android 模拟器和 Windows 验证起播；公版状态以所在地法律为准。
+- `triomi-pencilmation` 收录 Ross Bollinger 在 Internet Archive 发布的 11 部早期《Pencilmation》短片，授权为 [CC BY-NC 2.5](https://creativecommons.org/licenses/by-nc/2.5/)。`First Episode`、`Turtles in Time` 已在 Android 模拟器和 Windows 验证起播。
+- `triomi-traniello-animation` 收录 Raffaella Traniello 发布的 6 部动画短片，署名和 CC 授权见各作品页面。[`Pasta`](https://archive.org/details/PastaAnimation)、[`Cristallino`](https://archive.org/details/Cristallino_201503) 已在 Android 模拟器和 Windows 验证起播。
 - `triomi-jibi` 检索 [叽哔动漫](https://www.jibi.cc/) 番剧目录。实测部分视频画面自带博彩广告，不是客户端弹幕。
 - `triomi-haixingdmx` 检索 [海星动漫](https://www.haixingdmx.com/) 番剧目录。实测「播放列表 6」能起播，个别分片曾请求失败。
 

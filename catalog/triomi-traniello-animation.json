@@ -1,0 +1,29 @@
+{
+  "api": "9",
+  "type": "anime",
+  "name": "triomi-traniello-animation",
+  "version": "1.0",
+  "author": "Triomi",
+  "baseURL": "https://archive.org/",
+  "useNativePlayer": true,
+  "useWebview": false,
+  "searchMode": "api",
+  "chapterMode": "xpath",
+  "searchApiConfig": {
+    "request": {
+      "url": "https://archive.org/advancedsearch.php",
+      "query": {
+        "q": "mediatype:movies AND identifier:(PastaAnimation OR Cristallino_201503 OR FrOSCh OR CartiniAnimati OR Zooanimation OR Verdura) AND title:(@keyword)",
+        "fl": "identifier,title",
+        "rows": 6,
+        "output": "json"
+      }
+    },
+    "listPath": "$.response.docs[*]",
+    "namePath": "$.title",
+    "sourcePath": "$.identifier",
+    "sourceTemplate": "https://archive.org/details/@source"
+  },
+  "chapterRoads": "//a[starts-with(@href,'/download/') and contains(@href,'.mp4') and contains(@class,'download-pill')]",
+  "chapterResult": "."
+}
