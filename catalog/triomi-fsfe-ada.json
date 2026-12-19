@@ -1,0 +1,28 @@
+{
+  "api": "9",
+  "type": "anime",
+  "name": "triomi-fsfe-ada",
+  "version": "1.0",
+  "author": "Triomi",
+  "baseURL": "https://media.fsfe.org/",
+  "useNativePlayer": true,
+  "useWebview": false,
+  "searchMode": "api",
+  "searchApiConfig": {
+    "request": {
+      "url": "https://media.fsfe.org/api/v1/search/videos",
+      "query": { "search": "@keyword", "tagsAllOf": "Ada & Zangemann", "durationMin": 1890, "durationMax": 1897, "searchTarget": "local", "count": 25 }
+    },
+    "listPath": "$.data[*]",
+    "namePath": "$.name",
+    "sourcePath": "$.uuid"
+  },
+  "chapterMode": "api",
+  "chapterApiConfig": {
+    "request": { "url": "https://media.fsfe.org/api/v1/videos/@source" },
+    "roadsPath": "",
+    "episodesPath": "$",
+    "episodeNamePath": "$.name",
+    "episodeUrlPath": "$.streamingPlaylists[0].playlistUrl"
+  }
+}
