@@ -1,0 +1,29 @@
+{
+  "api": "9",
+  "type": "anime",
+  "name": "triomi-mccay-silent-animation",
+  "version": "1.0",
+  "author": "Triomi",
+  "baseURL": "https://archive.org/",
+  "useNativePlayer": true,
+  "useWebview": false,
+  "searchMode": "api",
+  "chapterMode": "xpath",
+  "searchApiConfig": {
+    "request": {
+      "url": "https://archive.org/advancedsearch.php",
+      "query": {
+        "q": "mediatype:movies AND identifier:(LittleNemo OR gertiethe-dinosaur-512kb OR the-sinking-of-the-lusitania-1918 OR WinsorMcCay1912HowAMosquitoOperates) AND title:(@keyword)",
+        "fl": "identifier,title",
+        "rows": 4,
+        "output": "json"
+      }
+    },
+    "listPath": "$.response.docs[*]",
+    "namePath": "$.title",
+    "sourcePath": "$.identifier",
+    "sourceTemplate": "https://archive.org/details/@source"
+  },
+  "chapterRoads": "//a[contains(@class,'download-pill') and (contains(@href,'_512kb.mp4') or contains(@href,'The_Sinking_of_the_Lusitania_') or contains(@href,'How_a_Mosquito_Operates.mp4')) and contains(@href,'.mp4')]",
+  "chapterResult": "."
+}

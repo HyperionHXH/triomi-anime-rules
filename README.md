@@ -26,6 +26,8 @@ GitHub Actions 每 15 分钟检查一次上游，实际执行时间取决于 Git
 - `triomi-nasa-lucy` 从 [NASA 官方视频库](https://images.nasa.gov/) 检索《Lucy’s Journey》航天科普动画，不提供当季番剧。搜 `Lucy`、`Launch` 或 `Instruments`；第 1、4 集已在 Android 模拟器和 Windows 验证起播。[NASA 媒体使用条款](https://www.nasa.gov/nasa-brand-center/images-and-media/)。
 - `triomi-fsfe-ada` 检索 [FSFE 发布的《Ada & Zangemann》动画电影](https://fsfe.org/activities/ada-zangemann/movie.html)。搜 `Ada`；英语和德语版已在 Android 模拟器和 Windows 验证起播。
 - `triomi-horscine-animation` 检索 [HorsCiné 动画目录](https://horscine.org/technique/animation/)，通过站方嵌入播放器获取视频。`Bendito`（第 II 部）和 `baron de crac` 已在 Android 模拟器和 Windows 验证起播；[作品授权说明](https://horscine.org/licences/)。
+- `triomi-mccay-silent-animation` 收录 Winsor McCay 的四部早期无声动画。`Little Nemo` 和 `Gertie` 已在 Android 模拟器和 Windows 验证起播。[美国国会图书馆的早期动画资料](https://www.loc.gov/collections/origins-of-american-animation/about-this-collection/)。
+- `triomi-prelinger-animation` 收录 [Prelinger 档案馆](https://archive.org/details/prelinger) 明确标记为公版的四部早期动画。`Junior Raindrop` 和 `Cinderella` 已在 Android 模拟器和 Windows 验证起播。[档案馆的授权说明](https://www.prelinger.com/prelarch.html)。
 - `triomi-jibi` 检索 [叽哔动漫](https://www.jibi.cc/) 番剧目录。实测部分视频画面自带博彩广告，不是客户端弹幕。
 - `triomi-haixingdmx` 检索 [海星动漫](https://www.haixingdmx.com/) 番剧目录。实测「播放列表 6」能起播，个别分片曾请求失败。
 

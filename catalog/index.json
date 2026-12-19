@@ -244,6 +244,15 @@
   {
     "author": "Triomi",
     "useNativePlayer": true,
+    "name": "triomi-mccay-silent-animation",
+    "version": "1.0",
+    "api": 9,
+    "origin": "Triomi",
+    "website": "https://archive.org/"
+  },
+  {
+    "author": "Triomi",
+    "useNativePlayer": true,
     "name": "triomi-morevna-animation",
     "version": "1.0",
     "api": 9,
@@ -272,6 +281,15 @@
     "author": "Triomi",
     "useNativePlayer": true,
     "name": "triomi-pencilmation",
+    "version": "1.0",
+    "api": 9,
+    "origin": "Triomi",
+    "website": "https://archive.org/"
+  },
+  {
+    "author": "Triomi",
+    "useNativePlayer": true,
+    "name": "triomi-prelinger-animation",
     "version": "1.0",
     "api": 9,
     "origin": "Triomi",
