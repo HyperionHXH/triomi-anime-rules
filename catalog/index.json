@@ -145,6 +145,15 @@
   {
     "author": "Triomi",
     "useNativePlayer": true,
+    "name": "triomi-acfuns",
+    "version": "1.0",
+    "api": 4,
+    "origin": "Triomi",
+    "website": "https://acfuns.net/"
+  },
+  {
+    "author": "Triomi",
+    "useNativePlayer": true,
     "name": "triomi-alice-comedies",
     "version": "1.0",
     "api": 9,
@@ -204,6 +213,15 @@
     "api": 4,
     "origin": "Triomi",
     "website": "https://dmbus.cc/"
+  },
+  {
+    "author": "Triomi",
+    "useNativePlayer": true,
+    "name": "triomi-dora-video",
+    "version": "1.0",
+    "api": 4,
+    "origin": "Triomi",
+    "website": "https://www.dora-video.cn/"
   },
   {
     "author": "Triomi",
@@ -294,6 +312,15 @@
     "api": 9,
     "origin": "Triomi",
     "website": "https://archive.org/"
+  },
+  {
+    "author": "Triomi",
+    "useNativePlayer": true,
+    "name": "triomi-lunatics-animation",
+    "version": "1.0",
+    "api": 9,
+    "origin": "Triomi",
+    "website": "https://tv.filmfreedom.net/"
   },
   {
     "author": "Triomi",
@@ -393,6 +420,15 @@
     "api": 9,
     "origin": "Triomi",
     "website": "https://wellcomecollection.org/"
+  },
+  {
+    "author": "Triomi",
+    "useNativePlayer": true,
+    "name": "triomi-windmill",
+    "version": "1.0",
+    "api": 4,
+    "origin": "Triomi",
+    "website": "https://www.fcdmcb.top/"
   },
   {
     "author": "Triomi",

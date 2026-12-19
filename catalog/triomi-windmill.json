@@ -1,0 +1,16 @@
+{
+  "api": "4",
+  "type": "anime",
+  "name": "triomi-windmill",
+  "version": "1.0",
+  "author": "Triomi",
+  "baseURL": "https://www.fcdmcb.top/",
+  "useNativePlayer": true,
+  "useWebview": true,
+  "searchURL": "https://www.fcdmcb.top/vsh/-------------.html?wd=@keyword",
+  "searchList": "//div[@class='module-card-item-title']/a[starts-with(@href,'/v/')]",
+  "searchName": ".",
+  "searchResult": ".",
+  "chapterRoads": "//div[contains(@class,'module-play-list-content')]",
+  "chapterResult": "//a[@class='module-play-list-link']"
+}

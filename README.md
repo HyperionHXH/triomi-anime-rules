@@ -39,6 +39,10 @@ GitHub Actions 每 15 分钟检查一次上游，实际执行时间取决于 Git
 - `triomi-jiujiu` 检索 [久久动漫](https://www.jiujiudongman.com/) 的公开番剧目录。手动导入后用 `葬送的芙莉莲` 验证搜索、28 集目录和第 1 集起播，覆盖 Android 模拟器与 Windows。
 - `triomi-xdm` 检索 [XDM 动漫](https://xdmdm.com/)；`triomi-dmbus` 是上游 `DM84` 同站的备用域名规则，不算独立新站。两条规则均用 `芙莉莲` 在 Android 模拟器与 Windows 验证搜索、分集和第 1 集起播。
 - `triomi-ssrfun` 检索 [SSRFun](https://www.ssrfun.com/)；`triomi-hmgdm` 检索 [哈密瓜动漫](https://hmgdm.com/)。两站均以《葬送的芙莉莲》第 1 集完成 Android 模拟器与 Windows 起播验收。哈密瓜使用「线路一」；同集的「线路三」在 Windows 超时。
+- `triomi-acfuns` 检索 [AcFuns](https://acfuns.net/)（不是 AcFun）。《黑塔利亚第四季》第 1 集已在 Android 模拟器和 Windows 验证起播。
+- `triomi-windmill` 检索 [风车动漫(p)](https://www.fcdmcb.top/)。《葬送的芙莉莲》第 1 集以站内第二条线路在两端验证起播。
+- `triomi-lunatics-animation` 检索 [Lunatics! 官方频道](https://tv.filmfreedom.net/c/lunatics_project)。`Textless Lunatics Pilot Opening`（CC BY-SA 4.0）已在两端验证起播；频道也包含制作花絮。
+- `triomi-dora-video` 检索 [哆啦新番社](https://www.dora-video.cn/) 的哆啦 A 梦合集。搜 `新番`，第 897 集已在 Android 模拟器与 Windows 验证起播。
 
 上游现役表示规则仍在 KazumiRules 目录。实际搜索和播放取决于站点、地区和播放器支持。
 规则更新不需要重新安装 Triomi。在应用内刷新仓库查看新增规则；已安装来源可在「番剧规则与来源」检查更新。

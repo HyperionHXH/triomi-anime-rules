@@ -1,0 +1,28 @@
+{
+  "api": "9",
+  "type": "anime",
+  "name": "triomi-lunatics-animation",
+  "version": "1.0",
+  "author": "Triomi",
+  "baseURL": "https://tv.filmfreedom.net/",
+  "useNativePlayer": true,
+  "useWebview": false,
+  "searchMode": "api",
+  "searchApiConfig": {
+    "request": {
+      "url": "https://tv.filmfreedom.net/api/v1/video-channels/lunatics_project/videos",
+      "query": { "search": "@keyword", "count": 25 }
+    },
+    "listPath": "$.data[*]",
+    "namePath": "$.name",
+    "sourcePath": "$.uuid"
+  },
+  "chapterMode": "api",
+  "chapterApiConfig": {
+    "request": { "url": "https://tv.filmfreedom.net/api/v1/videos/@source" },
+    "roadsPath": "",
+    "episodesPath": "$.streamingPlaylists[0]",
+    "episodeNamePath": "$.name",
+    "episodeUrlPath": "$.playlistUrl"
+  }
+}

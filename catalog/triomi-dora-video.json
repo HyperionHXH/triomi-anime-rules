@@ -1,0 +1,17 @@
+{
+  "api": "4",
+  "type": "anime",
+  "name": "triomi-dora-video",
+  "version": "1.0",
+  "author": "Triomi",
+  "baseURL": "https://www.dora-video.cn/",
+  "useNativePlayer": true,
+  "useWebview": true,
+  "useLegacyParser": true,
+  "searchURL": "https://www.dora-video.cn/search/@keyword/",
+  "searchList": "//div[@class='over']/a[contains(@href,'/archives/')]",
+  "searchName": ".",
+  "searchResult": ".",
+  "chapterRoads": "//div[contains(@class,'button-list')]",
+  "chapterResult": "//a[contains(@href,'action=get')]"
+}

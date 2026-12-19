@@ -1,0 +1,16 @@
+{
+  "api": "4",
+  "type": "anime",
+  "name": "triomi-acfuns",
+  "version": "1.0",
+  "author": "Triomi",
+  "baseURL": "https://acfuns.net/",
+  "useNativePlayer": true,
+  "useWebview": true,
+  "searchURL": "https://acfuns.net/search.html?q=@keyword",
+  "searchList": "//mdui-card[@class='ms-item' and starts-with(@href,'/voddetail/')]",
+  "searchName": "//h4",
+  "searchResult": ".",
+  "chapterRoads": "//div[@class='episodes']",
+  "chapterResult": "//mdui-button[starts-with(@href,'/vodplay/')]"
+}
