@@ -1,0 +1,29 @@
+{
+  "api": "9",
+  "type": "anime",
+  "name": "triomi-bloodspell",
+  "version": "1.0",
+  "author": "Triomi",
+  "baseURL": "https://archive.org/",
+  "useNativePlayer": true,
+  "useWebview": false,
+  "searchMode": "api",
+  "chapterMode": "xpath",
+  "searchApiConfig": {
+    "request": {
+      "url": "https://archive.org/advancedsearch.php",
+      "query": {
+        "q": "uploader:\"info@strangecompany.org\" AND mediatype:movies AND identifier:BloodSpell_Episode_* AND title:(@keyword)",
+        "fl": "identifier,title",
+        "rows": 25,
+        "output": "json"
+      }
+    },
+    "listPath": "$.response.docs[*]",
+    "namePath": "$.title",
+    "sourcePath": "$.identifier",
+    "sourceTemplate": "https://archive.org/details/@source"
+  },
+  "chapterRoads": "//a[contains(@href,'_Large_512kb.mp4')]",
+  "chapterResult": "."
+}
