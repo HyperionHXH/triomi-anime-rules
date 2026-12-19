@@ -172,6 +172,15 @@
   {
     "author": "Triomi",
     "useNativePlayer": true,
+    "name": "triomi-fedi-classic-cartoons",
+    "version": "1.0",
+    "api": 9,
+    "origin": "Triomi",
+    "website": "https://fedi.video/"
+  },
+  {
+    "author": "Triomi",
+    "useNativePlayer": true,
     "name": "triomi-haixingdmx",
     "version": "1.0",
     "api": 4,

@@ -1,0 +1,32 @@
+{
+  "api": "9",
+  "type": "anime",
+  "name": "triomi-fedi-classic-cartoons",
+  "version": "1.0",
+  "author": "Triomi",
+  "baseURL": "https://fedi.video/",
+  "useNativePlayer": true,
+  "useWebview": false,
+  "searchMode": "api",
+  "searchApiConfig": {
+    "request": {
+      "url": "https://fedi.video/api/v1/video-channels/animation/videos",
+      "query": {
+        "search": "@keyword",
+        "licenceOneOf": 7,
+        "count": 25
+      }
+    },
+    "listPath": "$.data[*]",
+    "namePath": "$.name",
+    "sourcePath": "$.uuid"
+  },
+  "chapterMode": "api",
+  "chapterApiConfig": {
+    "request": { "url": "https://fedi.video/api/v1/videos/@source" },
+    "roadsPath": "",
+    "episodesPath": "$",
+    "episodeNamePath": "$.name",
+    "episodeUrlPath": "$.streamingPlaylists[0].playlistUrl"
+  }
+}
