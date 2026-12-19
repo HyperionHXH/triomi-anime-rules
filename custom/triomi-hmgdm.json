@@ -1,0 +1,17 @@
+{
+  "api": "4",
+  "type": "anime",
+  "name": "triomi-hmgdm",
+  "version": "1.0",
+  "author": "Triomi",
+  "baseURL": "https://hmgdm.com/",
+  "useNativePlayer": true,
+  "useWebview": true,
+  "useLegacyParser": true,
+  "searchURL": "https://hmgdm.com/search?kw=@keyword",
+  "searchList": "//a[@class='video' and starts-with(@href,'/details/')]",
+  "searchName": "//div[@class='title']",
+  "searchResult": ".",
+  "chapterRoads": "//div[@id='playlist']/div/ul",
+  "chapterResult": "//li[@class='episode']/a[starts-with(@href,'/player/')]"
+}

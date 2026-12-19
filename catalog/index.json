@@ -244,6 +244,15 @@
   {
     "author": "Triomi",
     "useNativePlayer": true,
+    "name": "triomi-hmgdm",
+    "version": "1.0",
+    "api": 4,
+    "origin": "Triomi",
+    "website": "https://hmgdm.com/"
+  },
+  {
+    "author": "Triomi",
+    "useNativePlayer": true,
     "name": "triomi-holistic-forge-animation",
     "version": "1.0",
     "api": 9,
@@ -348,6 +357,15 @@
     "api": 9,
     "origin": "Triomi",
     "website": "https://archive.org/"
+  },
+  {
+    "author": "Triomi",
+    "useNativePlayer": true,
+    "name": "triomi-ssrfun",
+    "version": "1.0",
+    "api": 4,
+    "origin": "Triomi",
+    "website": "https://www.ssrfun.com/"
   },
   {
     "author": "Triomi",

@@ -1,0 +1,16 @@
+{
+  "api": "4",
+  "type": "anime",
+  "name": "triomi-ssrfun",
+  "version": "1.0",
+  "author": "Triomi",
+  "baseURL": "https://www.ssrfun.com/",
+  "useNativePlayer": true,
+  "useWebview": true,
+  "searchURL": "https://www.ssrfun.com/vodsearch/@keyword-------------.html",
+  "searchList": "//p[@class='card-title']/a[starts-with(@href,'/voddetail/')]",
+  "searchName": ".",
+  "searchResult": ".",
+  "chapterRoads": "//div[@class='ep-grid']",
+  "chapterResult": "//a[starts-with(@href,'/vodplay/')]"
+}
