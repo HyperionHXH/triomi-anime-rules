@@ -343,6 +343,15 @@
   {
     "author": "Triomi",
     "useNativePlayer": true,
+    "name": "triomi-mifun",
+    "version": "1.0",
+    "api": 4,
+    "origin": "Triomi",
+    "website": "https://ios.mifun.org/"
+  },
+  {
+    "author": "Triomi",
+    "useNativePlayer": true,
     "name": "triomi-morevna-animation",
     "version": "1.0",
     "api": 9,

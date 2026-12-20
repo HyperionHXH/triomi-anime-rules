@@ -1,0 +1,16 @@
+{
+  "api": "4",
+  "type": "anime",
+  "name": "triomi-mifun",
+  "version": "1.0",
+  "author": "Triomi",
+  "baseURL": "https://ios.mifun.org/",
+  "useNativePlayer": true,
+  "useWebview": true,
+  "searchURL": "https://ios.mifun.org/vodsearch/?wd=@keyword",
+  "searchList": "//div[contains(@class,'hl-item-title')]/a[starts-with(@href,'/voddetail/')]",
+  "searchName": ".",
+  "searchResult": ".",
+  "chapterRoads": "//div[contains(@class,'hl-tabs-box')]//div[contains(@class,'hl-list-wrap')]",
+  "chapterResult": "//a[starts-with(@href,'/vodplay/')]"
+}

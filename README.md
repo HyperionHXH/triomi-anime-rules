@@ -45,7 +45,9 @@ GitHub Actions 每 15 分钟检查一次上游，实际执行时间取决于 Git
 - `triomi-dora-video` 检索 [哆啦新番社](https://www.dora-video.cn/) 的哆啦 A 梦合集。搜 `新番`，第 897 集已在 Android 模拟器与 Windows 验证起播。
 - `triomi-esa-paxi` 检索 [欧洲航天局的 Paxi 科普动画](https://www.esa.int/media-collection/paxi-animations)。搜 `Paxi`；`Paxi explores ice` 和 `Paxi explores exoplanets!` 已在 Android 模拟器与 Windows 验证起播。作品使用以 [ESA 媒体条款](https://www.esa.int/terms-and-conditions/terms-and-conditions-for-images-and-videos) 为准。
 
-按目录站点去重，自维护规则覆盖 20 个不在上游目录里的站点。Internet Archive 上的多个作品目录只计一个；`triomi-dmbus` 不重复计入。这 20 个站点既有追番目录，也有经典动画档案、原创频道和科普动画，不等于 20 个当季新番站。
+- `triomi-mifun`：从 [Animeko 社区订阅](https://github.com/creamycake-anime/animeko-subs) 发现 MiFun 的可用站点，按该站公开页面重新编写 Kazumi 规则。用《葬送的芙莉莲》第一季验证了搜索、28 集目录及「播放列表 1」第 1 集在 Android 模拟器和 Windows 起播。上游同站旧版 `mifun` 仍保留在归档。
+
+自维护规则既有追番目录，也有经典动画档案、原创频道和科普动画。同站镜像和同站不同作品目录不算独立站点。
 
 上游现役表示规则仍在 KazumiRules 目录。实际搜索和播放取决于站点、地区和播放器支持。
 规则更新不需要重新安装 Triomi。在应用内刷新仓库查看新增规则；已安装来源可在「番剧规则与来源」检查更新。
