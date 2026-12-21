@@ -22,17 +22,6 @@
     "website": "https://www.agedm.io/"
   },
   {
-    "name": "blbl",
-    "version": "1.0",
-    "useNativePlayer": true,
-    "antiCrawlerEnabled": false,
-    "author": "",
-    "lastUpdate": 1797516060000,
-    "api": 1,
-    "origin": "KazumiRules",
-    "website": "https://www.blbl.tv/"
-  },
-  {
     "name": "cyfz",
     "version": "1.1",
     "useNativePlayer": true,
@@ -100,25 +89,14 @@
   },
   {
     "name": "lzizy",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "useNativePlayer": true,
     "antiCrawlerEnabled": false,
     "author": "",
-    "lastUpdate": 1797654252000,
+    "lastUpdate": 1797822113000,
     "api": 10,
     "origin": "KazumiRules",
     "website": "https://lzizy.net/"
-  },
-  {
-    "name": "mgnacg",
-    "version": "1.2",
-    "useNativePlayer": true,
-    "antiCrawlerEnabled": false,
-    "author": "",
-    "lastUpdate": 1792059072000,
-    "api": 9,
-    "origin": "KazumiRules",
-    "website": "https://www.mgnacg.com/media/"
   },
   {
     "name": "mifun",
